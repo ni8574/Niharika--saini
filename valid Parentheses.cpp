@@ -1,3 +1,6 @@
+#include<iostream>
+using namespace std;
+
 class Solution {
 public:
 
@@ -42,3 +45,10 @@ else{
         
     }
 };
+int main(){
+    string s;
+    cin >> s;
+    isValid('{}'){
+        
+    }
+}
